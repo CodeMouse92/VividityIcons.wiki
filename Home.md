@@ -1,4 +1,4 @@
 # Vividity: Design Notes Wiki
 
-### [Applications](apps)
+### [Applications](Applications)
 ### [Status](status)
