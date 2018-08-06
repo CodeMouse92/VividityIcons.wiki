@@ -1,22 +1,13 @@
-VIVIDITY ICON SET
-#####################
+## Development
 
-APPLICATIONS
-=====================
-
-DEVELOPMENT
----------------------
-
-Database
-^^^^^^^^^^^^^^^^^^^^
+### Database
 
 * DB Browser for SQLite
 * FlameRobin
 * MySQL Workbench
 * pcAdmin III
 
-Debuggers
-^^^^^^^^^^^^^^^^^^^^
+### Debuggers
 
 * D-Feet
 * KCachegrind
@@ -24,8 +15,7 @@ Debuggers
 * Sysprof
 * VisualVM
 
-Editors and IDEs
-^^^^^^^^^^^^^^^^^^^^
+### Editors and IDEs
 
 * ~Anjuta
 * ~Atom
@@ -74,8 +64,7 @@ Editors and IDEs
 * wxHexEditor
 * XML Copy Editor
 
-Tools
-^^^^^^^^^^^^^^^^^^^^
+### Tools
 
 * Accerciser
 * CMake
@@ -86,8 +75,7 @@ Tools
 * GNOME Hex Editor
 * Zeal
 
-UI Builders
-^^^^^^^^^^^^^^^^^^^^
+### UI Builders
 
 * Glade
 * KAppTemplate
@@ -96,8 +84,7 @@ UI Builders
 * Qt 5 Designer
 * Qt 5 Linguist
 
-VCS
-^^^^^^^^^^^^^^^^^^^^
+### VCS
 
 * Bazaar Explorer
 * Diffuse Merge Tool
@@ -113,20 +100,17 @@ VCS
 * TortoiseHg
 * TortoiseSVN
 
-EDUCATION
----------------------
+## Education
 
 NOTE: Look at the "KDE Education Module"
 
-Astronomy
-^^^^^^^^^^^^^^^^^^^^
+### Astronomy
 
 * GPredict
 * KStars
 * Stellarium
 
-Chemistry
-^^^^^^^^^^^^^^^^^^^^
+### Chemistry
 
 * Avogadro
 * Cain
@@ -139,8 +123,7 @@ Chemistry
 * Kalzium
 * Periodic Table
 
-Electrical
-^^^^^^^^^^^^^^^^^^^^
+### Electrical
 
 * cvpcb
 * Eeschema
@@ -151,8 +134,7 @@ Electrical
 * Pcb Calculator
 * PCB Desginer
 
-Games
-^^^^^^^^^^^^^^^^^^^^
+### Games
 
 * Atomix
 * Colobot
@@ -161,16 +143,14 @@ Games
 * Robocode
 * Tuxpaint
 
-Geography
-^^^^^^^^^^^^^^^^^^^^
+### Geography
 
 * Google Earth
 * KDE Marble
 * KGeography
 * Marble
 
-Language
-^^^^^^^^^^^^^^^^^^^^
+### Language
 
 * Kanagram
 * KHangMan
@@ -178,8 +158,7 @@ Language
 * Parley
 * WordNet
 
-Math
-^^^^^^^^^^^^^^^^^^^^
+### Math
 
 * Cantor
 * ConvertAll
@@ -201,38 +180,32 @@ Math
 * TILP
 * Zegrapher
 
-Music
-^^^^^^^^^^^^^^^^^^^^
+### Music
 
 * Minuet
 * Nootka
 
-Programming
-^^^^^^^^^^^^^^^^^^^^
+### Programming
 
 * KTurtle
 * Scratch
 * Sonic Pi
 
-Typing
-^^^^^^^^^^^^^^^^^^^^
+### Typing
 
 * Klavaro
 * KTouch
 * Tux Typing
 
-Weather
-^^^^^^^^^^^^^^^^^^^^
+### Weather
 
 * AWeather
 * GNOME Weather
 
 
-GAMES
----------------------
+## Games
 
-Games
-^^^^^^^^^^^^^^^^^^^^^
+### Games
 
 NOTE: Check KDE Games Module
 
@@ -325,8 +298,7 @@ NOTE: Check KDE Games Module
 * Waste's Edge
 * Xboard
 
-Emulators and Engines
-^^^^^^^^^^^^^^^^^^^^^
+### Emulators and Engines
 
 * Dolphin Emulator
 * DOSBox Emulator
@@ -354,11 +326,9 @@ Emulators and Engines
 * Virtual Jaguar
 * WINE
 
-GRAPHICS
----------------------
+## Graphics
 
-3D
-^^^^^^^^^^^^^^^^^^^^^
+### 3D
 
 * Art of Illusion
 * Ayam
@@ -368,8 +338,7 @@ GRAPHICS
 * Sweet Home 3D
 * Wings 3D
 
-CAD
-^^^^^^^^^^^^^^^^^^^^^
+### CAD
 
 * BrisCAD™
 * BRL-CAD
@@ -379,16 +348,14 @@ CAD
 * OpenSCAD
 * QCAD
 
-Fonts
-^^^^^^^^^^^^^^^^^^^^^
+### Fonts
 
 * BirdFont
 * FontForge
 * Font Manager
 * Font Viewer
 
-Editing/Painting
-^^^^^^^^^^^^^^^^^^^^^
+### Editing/Painting
 
 * ~GIMP
 * Krita
@@ -396,8 +363,7 @@ Editing/Painting
 * Pencil Sheep
 * Pinta
 
-Photography
-^^^^^^^^^^^^^^^^^^^^^
+### Photography
 
 * Converseen
 * Darktable
@@ -410,8 +376,7 @@ Photography
 * Shotwell
 * Showfoto
 
-Vector
-^^^^^^^^^^^^^^^^^^^^^
+### Vector
 
 * ~Inkscape
 * Karbon
@@ -419,8 +384,7 @@ Vector
 * Synfig Studio
 * Vectr
 
-Viewers
-^^^^^^^^^^^^^^^^^^^^^
+### Viewers
 
 * Eye of GNOME
 * Eye of MATE Image Viewer
@@ -431,8 +395,7 @@ Viewers
 * Mirage
 * Ristretto
 
-Other
-^^^^^^^^^^^^^^^^^^^^
+### Other
 
 * Cheese
 * gPick
@@ -445,11 +408,9 @@ Other
 * XSane Image Scanner
 
 
-INTERNET
----------------------
+## Internet
 
-Browsers
-^^^^^^^^^^^^^^^^^^^^^
+### Browsers
 
 * ~Brave
 * ~Chrome
@@ -460,8 +421,7 @@ Browsers
 * Tor Browser
 * ~Vivaldi
 
-Chat
-^^^^^^^^^^^^^^^^^^^^^^
+### Chat
 
 * Discord
 * Empathy
@@ -481,8 +441,7 @@ Chat
 * Telegram Desktop
 * TorChat
 
-Email/RSS/Newsgroup
-^^^^^^^^^^^^^^^^^^^^
+### Email/RSS/Newsgroup
 
 * Akregator
 * Corebird
@@ -497,8 +456,7 @@ Email/RSS/Newsgroup
 * Whalebird
 * winds
 
-Files
-^^^^^^^^^^^^^^^^^^^^^
+### Files
 
 * Caja Dropbox
 * Deluge
@@ -512,8 +470,7 @@ Files
 * Transmission
 * uGet
 
-Other
-^^^^^^^^^^^^^^^^^^^^^
+### Other
 
 * Bitwarden
 * Wicd Network Manager
@@ -521,11 +478,9 @@ Other
 * Zenmap
 
 
-MULTIMEDIA
----------------------
+## Multimedia
 
-Music Players
-^^^^^^^^^^^^^^^^^^^^^
+### Music Players
 
 * ~Amarok
 * Audacious
@@ -540,8 +495,7 @@ Music Players
 * SMPlayer
 * ~Spotify
 
-Tagging
-^^^^^^^^^^^^^^^^^^^^^
+### Tagging
 
 * EasyTAG
 * Ex Falso
@@ -550,8 +504,7 @@ Tagging
 * MediaInfo
 * MusicBrainz Picard
 
-Video Players
-^^^^^^^^^^^^^^^^^^^^^
+### Video Players
 
 * Dragon Player
 * GNOME MPV
@@ -563,11 +516,9 @@ Video Players
 * xine
 
 
-OFFICE
-----------------------
+## Office
 
-Suites
-^^^^^^^^^^^^^^^^^^^^^^
+### Suites
 
 * Apache OpenOffice (same as LibreOffice)
 * Calligra
@@ -594,8 +545,7 @@ Suites
   * WPS Spreadsheets
   * WPS Presentation
 
-Calendar
-^^^^^^^^^^^^^^^^^^^^^^
+### Calendar
 
 * Calendar (GNOME)
 * Clocks (GNOME)
@@ -609,13 +559,11 @@ Calendar
 * KOrganizer
 * Osmo
 
-Contacts
-^^^^^^^^^^^^^^^^^^^^^^
+### Contacts
 
 * GNOME Contacts
 
-Documents & eBooks
-^^^^^^^^^^^^^^^^^^^^^^
+### Documents & eBooks
 
 * Atril
 * Buka
@@ -627,8 +575,7 @@ Documents & eBooks
 * Xiphos
 * Xournal
 
-Finance
-^^^^^^^^^^^^^^^^^^^^^^
+### Finance
 
 * Eqonomize!
 * HomeBank
@@ -636,14 +583,12 @@ Finance
 * KMyMoney
 * skrooge
 
-Flowchart
-^^^^^^^^^^^^^^^^^^^^^^
+### Flowchart
 
 * Dia
 * Freeplane
 
-Notes
-^^^^^^^^^^^^^^^^^^^^^^
+### Notes
 
 * BasKet Note Pads
 * CherryTree
@@ -661,19 +606,16 @@ Notes
 * Xpad
 * Zim Desktop Wiki
 
-Recipes
-^^^^^^^^^^^^^^^^^^^^^^
+### Recipes
 
 * GNOME Recipes
 * Gourmet
 
-Spreadsheets
-^^^^^^^^^^^^^^^^^^^^^^
+### Spreadsheets
 
 * Gnumeric
 
-Tools
-^^^^^^^^^^^^^^^^^^^^^^
+### Tools
 
 * Dictionary
 * gLabels
@@ -683,10 +625,8 @@ Tools
 * Gramps
 * MATE Dictionary
 * Subsurface
-* Writefull
 
-Word Processors
-^^^^^^^^^^^^^^^^^^^^^^
+### Word Processors
 
 * AbiWord
 * FocusWriter
@@ -694,26 +634,22 @@ Word Processors
 * Writetype
 
 
-PRODUCTION
-----------------------
+## Production
 
-Audio Engineering
-^^^^^^^^^^^^^^^^^^^^^^
+### Audio Engineering
 
 * Ardour
 * Audacity
 * LMMS
 * Mixxx
 
-Converters
-^^^^^^^^^^^^^^^^^^^^^
+### Converters
 
 * Handbrake
 * SoundConverter
 * soundKonverter
 
-Disk Burning
-^^^^^^^^^^^^^^^^^^^^^
+### Disk Burning
 
 * Brasero
 * dvdisaster
@@ -721,14 +657,12 @@ Disk Burning
 * K3b
 * Xfburn
 
-DVD Production
-^^^^^^^^^^^^^^^^^^^^^
+### DVD Production
 
 * Bombono DVD
 * DVDStyler
 
-Screencasting
-^^^^^^^^^^^^^^^^^^^^^
+### Screencasting
 
 * GNOME Screenshot
 * Kazam
@@ -737,8 +671,7 @@ Screencasting
 * Shutter
 * SimpleScreenRecorder
 
-Sheet Music
-^^^^^^^^^^^^^^^^^^^^^
+### Sheet Music
 
 * Denemo
 * Frescobaldi
@@ -748,8 +681,7 @@ Sheet Music
 * Rosegarden
 * Tuxguitar
 
-Video Editing
-^^^^^^^^^^^^^^^^^^^^
+### Video Editing
 
 * Flowblade
 * Kdenlive
@@ -757,18 +689,15 @@ Video Editing
 * OpenShot
 * Pitivi
 
-Other
-^^^^^^^^^^^^^^^^^^^^
+### Other
 
 * Fmit
 * QjackCtl
 
 
-UTILITIES
---------------------
+## Utilities
 
-Archive
-^^^^^^^^^^^^^^^^^^^^
+### Archive
 
 * Ark
 * Engrampa Archive Manager
@@ -776,8 +705,7 @@ Archive
 * GNOME Archive Manager
 * Xarchiver
 
-Backup
-^^^^^^^^^^^^^^^^^^^^
+### Backup
 
 * Back In Time
 * Duplicity
@@ -787,8 +715,7 @@ Backup
 * Simple Backup Solution
 * TimeShift
 
-File Browsers
-^^^^^^^^^^^^^^^^^^^^
+### File Browsers
 
 * ~Caja
 * ~Dolphin
@@ -799,8 +726,7 @@ File Browsers
 * ~Thunar
 * ~XFE
 
-System
-^^^^^^^^^^^^^^^^^^^^
+### System
 
 * Docky
 * dconf Edtior
@@ -818,8 +744,7 @@ System
 * Synaptic Package Manager
 * System Log
 
-Terminals
-^^^^^^^^^^^^^^^^^^^^
+### Terminals
 
 * Eterm
 * Final Term
@@ -839,8 +764,7 @@ Terminals
 * xterm
 * Yakuake
 
-Utilities
-^^^^^^^^^^^^^^^^^^^^
+### Utilities
 
 * Accountable2You
 * Alarm Clock
