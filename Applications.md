@@ -17,34 +17,34 @@
 
 ### Editors and IDEs
 
-* ~Anjuta
-* ~Atom
+* ~~Anjuta~~
+* ~~Atom~~
 * Bless Hex Editor
-* ~Bluefish Editor
-* ~Brackets
+* ~~Bluefish Editor~~
+* ~~Brackets~~
 * Builder
-* ~Code::Blocks IDE
-* Eclipse
+* ~~Code::Blocks IDE~~
+* ~~Eclipse~~
 * Eric Python IDE
-* ~FeatherPad
-* ~Geany
-* ~gedit
-* GNU Emacs
+* ~~FeatherPad~~
+* ~~Geany~~
+* ~~gedit~~
+* ~~GNU Emacs~~
 * (Jetbrains)
   * AppCode
   * CLion
   * DataGrip
   * GoLand
-  * IntelliJ IDEA Community
+  * ~~IntelliJ IDEA Community~~
   * IntelliJ IDEA Ultimate
   * PhpStorm
   * PyCharm EDU
-  * PyCharm CE
+  * ~~PyCharm CE~~
   * PyCharm Pro
   * RubyMine
   * WebStorm
-* ~Leafpad
-* ~Kate
+* ~~Leafpad~
+* ~~Kate~~
 * KDevelop
 * KWrite
 * medit
@@ -53,14 +53,14 @@
 * NINJA-IDE
 * Notepad-Plus-Plus
 * notepadqq
-* ~Pluma
+* ~~Pluma~~
 * Poedit
 * SciTE Text Editor
 * Spyder
 * Sublime Text
 * TEA
-* Vim
-* ~VSCode
+* ~~Vim~~
+* ~~VSCode~~
 * wxHexEditor
 * XML Copy Editor
 
@@ -95,7 +95,7 @@
 * KDiff3
 * kdesvn
 * Kompare
-* Meld
+* ~~Meld~~
 * QGit
 * TortoiseHg
 * TortoiseSVN
@@ -108,7 +108,7 @@ NOTE: Look at the "KDE Education Module"
 
 * GPredict
 * KStars
-* Stellarium
+* ~~Stellarium~~
 
 ### Chemistry
 
@@ -120,7 +120,7 @@ NOTE: Look at the "KDE Education Module"
 * GPeriodic
 * GPredict
 * GSpectrum
-* Kalzium
+* ~~Kalzium~~
 * Periodic Table
 
 ### Electrical
@@ -161,11 +161,11 @@ NOTE: Look at the "KDE Education Module"
 ### Math
 
 * Cantor
-* ConvertAll
+* ~~ConvertAll~~
 * Fraqtive
 * FreeMat
 * galculator
-* GeoGebra
+* ~~GeoGebra~~
 * GNOME Calculator
 * GNU Octave
 * KAlgebra
@@ -176,9 +176,9 @@ NOTE: Look at the "KDE Education Module"
 * MATE Calculator
 * MATLAB
 * qalculate
-* SpeedCalc
+* ~~SpeedCalc~~
 * TILP
-* Zegrapher
+* ~~Zegrapher~~
 
 ### Music
 
@@ -199,7 +199,7 @@ NOTE: Look at the "KDE Education Module"
 
 ### Weather
 
-* AWeather
+* ~~AWeather~~
 * GNOME Weather
 
 
@@ -332,7 +332,7 @@ NOTE: Check KDE Games Module
 
 * Art of Illusion
 * Ayam
-* Blender
+* ~~Blender~~
 * Cura
 * MeshLab
 * Sweet Home 3D
@@ -350,15 +350,15 @@ NOTE: Check KDE Games Module
 
 ### Fonts
 
-* BirdFont
+* ~~BirdFont~~
 * FontForge
 * Font Manager
 * Font Viewer
 
 ### Editing/Painting
 
-* ~GIMP
-* Krita
+* ~~GIMP~~
+* ~~Krita~~
 * MyPaint
 * Pencil Sheep
 * Pinta
@@ -366,7 +366,7 @@ NOTE: Check KDE Games Module
 ### Photography
 
 * Converseen
-* Darktable
+* ~~Darktable~~
 * digiKam
 * Luminance HDR
 * Nomacs
@@ -378,10 +378,10 @@ NOTE: Check KDE Games Module
 
 ### Vector
 
-* ~Inkscape
-* Karbon
+* ~~Inkscape~~
+* ~~Karbon~~
 * Pencil2D
-* Synfig Studio
+* ~~Synfig Studio~~
 * Vectr
 
 ### Viewers
@@ -403,37 +403,36 @@ NOTE: Check KDE Games Module
 * Pencil
 * Scan Tailor
 * Screen Ruler
-* Simple Scan
+* ~~Simple Scan~~
 * Stegosuite
 * XSane Image Scanner
-
 
 ## Internet
 
 ### Browsers
 
-* ~Brave
-* ~Chrome
-* ~Chromium
-* ~Firefox
+* ~~Brave~~
+* ~~Chrome~~
+* ~~Chromium~~
+* ~~Firefox~~
 * Iceweasel
-* ~Opera
+* ~~Opera~~
 * Tor Browser
-* ~Vivaldi
+* ~~Vivaldi~~
 
 ### Chat
 
-* Discord
+* ~~Discord~~
 * Empathy
 * Flock
-* ~Hexchat
+* ~~Hexchat~~
 * IRCCloud
 * konversation
 * KVirc
 * Mumble
 * Pidgin
 * Quassel IRC
-* Rambox
+* ~~Rambox~~
 * Ricochet IM
 * Rocket.Chat+
 * Slack
@@ -452,7 +451,7 @@ NOTE: Check KDE Games Module
 * Pan
 * QuiteRSS
 * Sylpheed
-* Thunderbird
+* ~~Thunderbird~~
 * Whalebird
 * winds
 
@@ -467,7 +466,7 @@ NOTE: Check KDE Games Module
 * OnionShare
 * qBittorrent
 * Seafile
-* Transmission
+* ~~Transmission~~
 * uGet
 
 ### Other
@@ -477,23 +476,22 @@ NOTE: Check KDE Games Module
 * Wireshark
 * Zenmap
 
-
 ## Multimedia
 
 ### Music Players
 
-* ~Amarok
+* ~~Amarok~~
 * Audacious
 * Banshee
-* ~Clementine
+* ~~Clementine~~
 * GNOME Music
-* ~Kaffeine
-* ~Pithos
+* ~~Kaffeine~~
+* ~~Pithos~~
 * Qmmp
 * Quod Libet
-* ~Rhythmbox
+* ~~Rhythmbox~~
 * SMPlayer
-* ~Spotify
+* ~~Spotify~~
 
 ### Tagging
 
@@ -532,13 +530,13 @@ NOTE: Check KDE Games Module
   * FreeOffice TextMaker
   * FreeOffice PlanMaker
   * FreeOffice Presentations
-* ~LibreOffice
-  * ~LibreOffice Writer
-  * ~LibreOffice Calc
-  * ~LibreOffice Impress
-  * ~LibreOffice Draw
-  * ~LibreOffice Math
-  * ~LibreOffice Base
+* ~~LibreOffice~~
+  * ~~LibreOffice Writer~~
+  * ~~LibreOffice Calc~~
+  * ~~LibreOffice Impress~~
+  * ~~LibreOffice Draw~~
+  * ~~LibreOffice Math~~
+  * ~~LibreOffice Base~~
 * ONLYOFFICE
 * WPS Office
   * WPS Writer
@@ -572,6 +570,7 @@ NOTE: Check KDE Games Module
 * GNOME Books
 * GNOME Documents
 * Okular
+* ~~Scribus~~
 * Xiphos
 * Xournal
 
@@ -598,7 +597,7 @@ NOTE: Check KDE Games Module
 * KNotes
 * Lifeograph
 * Notes
-* ~Simplenote
+* ~~Simplenote~~
 * Renku
 * Rhinote
 * Tomboy Notes
@@ -629,17 +628,15 @@ NOTE: Check KDE Games Module
 ### Word Processors
 
 * AbiWord
-* FocusWriter
+* ~~FocusWriter~~
 * Plume Creator
-* Writetype
-
 
 ## Production
 
 ### Audio Engineering
 
 * Ardour
-* Audacity
+* ~~Audacity~~
 * LMMS
 * Mixxx
 
@@ -666,7 +663,7 @@ NOTE: Check KDE Games Module
 
 * GNOME Screenshot
 * Kazam
-* OBS
+* ~~OBS~~
 * Peek
 * Shutter
 * SimpleScreenRecorder
@@ -676,8 +673,8 @@ NOTE: Check KDE Games Module
 * Denemo
 * Frescobaldi
 * LilyPond
-* MuseScore
-* MuseScore 2
+* ~~MuseScore~~
+* ~~MuseScore 2~~
 * Rosegarden
 * Tuxguitar
 
@@ -693,7 +690,6 @@ NOTE: Check KDE Games Module
 
 * Fmit
 * QjackCtl
-
 
 ## Utilities
 
@@ -717,14 +713,14 @@ NOTE: Check KDE Games Module
 
 ### File Browsers
 
-* ~Caja
-* ~Dolphin
-* ~Krusader
-* ~Midnight Commander
-* ~Nautilus
-* ~PCManFM
-* ~Thunar
-* ~XFE
+* ~~Caja~~
+* ~~Dolphin~~
+* ~~Krusader~~
+* ~~Midnight Commander~~
+* ~~Nautilus~~
+* ~~PCManFM~~
+* ~~Thunar~~
+* ~~XFE~~
 
 ### System
 
