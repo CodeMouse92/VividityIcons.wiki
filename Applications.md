@@ -545,8 +545,8 @@ NOTE: Check KDE Games Module
 
 ### Calendar
 
-* Calendar (GNOME)
-* Clocks (GNOME)
+* ~~Calendar (GNOME)~~
+* ~~Clocks (GNOME)~~
 * Evolution
 * Getting Things GNOME
 * Orage Calendar
@@ -577,7 +577,7 @@ NOTE: Check KDE Games Module
 ### Finance
 
 * Eqonomize!
-* HomeBank
+* ~~HomeBank~~
 * GnuCash
 * KMyMoney
 * skrooge
@@ -616,12 +616,12 @@ NOTE: Check KDE Games Module
 
 ### Tools
 
-* Dictionary
+* ~~Dictionary~~
 * gLabels
-* GNOME Dictionary
+* ~~GNOME Dictionary~~
 * GNOME Maps
 * GoldenDict
-* Gramps
+* ~~Gramps~~
 * MATE Dictionary
 * Subsurface
 
@@ -681,7 +681,7 @@ NOTE: Check KDE Games Module
 ### Video Editing
 
 * Flowblade
-* Kdenlive
+* ~~Kdenlive~~
 * Kino
 * OpenShot
 * Pitivi
