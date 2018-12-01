@@ -43,7 +43,7 @@
   * PyCharm Pro
   * RubyMine
   * WebStorm
-* ~~Leafpad~
+* ~~Leafpad~~
 * ~~Kate~~
 * KDevelop
 * KWrite
