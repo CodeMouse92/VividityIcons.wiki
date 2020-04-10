@@ -60,7 +60,7 @@
 * Sublime Text
 * TEA
 * ~~Vim~~
-* ~~VSCode~~
+* ~~Visual Studio Code~~
 * wxHexEditor
 * XML Copy Editor
 
@@ -430,13 +430,13 @@ NOTE: Check KDE Games Module
 * konversation
 * KVirc
 * Mumble
-* Pidgin
+* ~~Pidgin~~
 * Quassel IRC
 * ~~Rambox~~
 * Ricochet IM
 * Rocket.Chat+
 * Slack
-* Skype
+* ~~Skype~~
 * Telegram Desktop
 * TorChat
 
@@ -547,12 +547,12 @@ NOTE: Check KDE Games Module
 
 * ~~Calendar (GNOME)~~
 * ~~Clocks (GNOME)~~
-* Evolution
+* ~~Evolution~~
 * Getting Things GNOME
 * Orage Calendar
 * Task Coach
 * Tasque
-* Thunderbird
+* ~~Thunderbird~~
 * To Do (GNOME)
 * KOrganizer
 * Osmo
