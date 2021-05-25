@@ -437,7 +437,7 @@ NOTE: Check KDE Games Module
 * Rocket.Chat+
 * Slack
 * ~~Skype~~
-* Telegram Desktop
+* ~~Telegram Desktop~~
 * TorChat
 
 ### Email/RSS/Newsgroup
